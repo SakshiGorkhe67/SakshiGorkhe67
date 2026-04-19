@@ -38,10 +38,10 @@ Worked extensively with **MySQL** and **RESTful APIs**, including testing and va
 Java Development, Spring Boot, REST API Design, Process Automation, and **Agentic AI**
 
 📫 **Contact**
-Email: *(add your email here)*
+Email:sakshigorkhe67@gmail.com
 
 🔗 **Profiles**
 GitHub: https://github.com/SakshiGorkhe67
-LinkedIn: *(add your LinkedIn profile link)*
+LinkedIn:https://www.linkedin.com/in/sakshi-g-9b33991b4/
 
 ⚡ Focused on delivering practical, high-impact solutions by combining strong Java development skills with intelligent automation.
